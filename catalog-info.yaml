@@ -2,10 +2,10 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: customer-orders-service
-  description: REST API for customer order management
+  description: Flask microservice
   annotations:
-    github.com/project-slug: /
+    github.com/project-slug: tulikatanu/customer-orders-service
 spec:
   type: service
-  owner: team-a
-  lifecycle: experimental
+  lifecycle: production
+  owner: user:tulikatanu
